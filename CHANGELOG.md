@@ -1,6 +1,14 @@
 # Nouveautés
 
-L'application s'appelle désormais **À la louche**. Les versions 0.1 à 0.6 portent encore le nom Cuisine+.
+## 0.7.1 (2 janvier 2027)
+
+- L'application s'appelle désormais « À la louche ». Elle s'installe par-dessus Cuisine+, et les recettes sont conservées.
+
+## 0.7 (2 janvier 2027)
+
+- Connexion avec Google, facultative, depuis le menu ⋮ ou l'accueil d'un carnet vide.
+- Une fois connecté, les recettes et leurs photos sont enregistrées en ligne et se retrouvent sur un autre téléphone. L'application reste utilisable sans Internet, et envoie les changements au retour du réseau.
+- « Mon compte » indique si tout est bien en ligne, et permet de se déconnecter ou de supprimer le compte.
 
 ## 0.6 (2 janvier 2027)
 
