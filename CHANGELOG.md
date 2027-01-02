@@ -1,0 +1,34 @@
+# Nouveautés
+
+## 0.6 (2 janvier 2027)
+
+- L'accueil devient un sommaire : trois colonnes de cases, chacune avec son icône, son nom et son numéro.
+- Des onglets numérotés sur le bord droit permettent de passer directement d'un type de plat à l'autre.
+- Chercher, ajouter, exporter et importer passent dans de petites icônes rondes en haut de page.
+- Titres en caractères à empattements, page presque blanche, tons beige et taupe conservés.
+- Cases et vignettes plus grandes sur tablette.
+
+## 0.5 (1er janvier 2027)
+
+- L'accueil propose d'abord de choisir un type de plat : entrées, plats, accompagnements, desserts, goûters, pains, sauces ou boissons. Les vignettes de ce type s'affichent ensuite.
+- « Toutes les recettes » et la recherche de l'accueil couvrent tout le carnet.
+- Une recette ajoutée depuis un type de plat y est rangée d'office.
+
+## 0.4 (1er janvier 2027)
+
+- Nouvelle clé de signature, gardée hors du dépôt. Depuis une version précédente, exporte ton carnet, désinstalle l'application, installe la 0.4, puis importe ton carnet.
+
+## 0.3 (1er janvier 2027)
+
+- Nouveau design, doux et épuré, en beige et taupe.
+- Les ingrédients sont regroupés dans un cadre, et le nombre de personnes se règle juste au-dessus.
+- Mode nuit et icône accordés aux nouvelles couleurs.
+
+## 0.2 (1er janvier 2027)
+
+- L'accueil présente les recettes en petites vignettes avec la photo du plat.
+
+## 0.1 (1er janvier 2027)
+
+- Première version : recettes, recherche, catégories, photos, calcul des quantités.
+- Export et import du carnet pour changer de téléphone.
