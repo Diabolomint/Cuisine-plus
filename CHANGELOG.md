@@ -1,5 +1,14 @@
 # Nouveautés
 
+## 0.8 (2 janvier 2027)
+
+- L'application s'ouvre sur le choix d'un profil : le sien, et ceux de ses proches. Chacun a un nom et un avatar, avec une couleur, un emoji ou une photo.
+- Groupe de proches : on en crée un, on envoie le code d'invitation, et chacun voit les recettes et les photos des autres. Chacun reste seul à pouvoir modifier les siennes. La personne qui a créé le groupe peut en retirer quelqu'un.
+- Une recette peut être associée à plusieurs personnes : elle apparaît alors parmi les recettes de chacune.
+- Filtre « Mes recettes », « Tous les profils » ou par personne, dans les catégories comme dans les vignettes.
+- « Leurs réalisations », sur chaque recette : chacun y ajoute la photo de sa version, avec une légende. Un toucher l'ouvre en plein écran, et une photo peut devenir la vignette de la recette.
+- L'export emporte aussi le profil et les photos postées.
+
 ## 0.7.1 (2 janvier 2027)
 
 - L'application s'appelle désormais « À la louche ». Elle s'installe par-dessus Cuisine+, et les recettes sont conservées.

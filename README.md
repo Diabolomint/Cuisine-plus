@@ -2,15 +2,17 @@
 
 # À la louche
 
-Le carnet de recettes de la maison, sur Android. Simple, épuré, et bientôt à partager entre proches.
+Le carnet de recettes de la maison, sur Android. Simple, épuré, et à partager entre proches.
 
 <a href="https://github.com/Diabolomint/Cuisine-plus/raw/HEAD/telechargement/cuisine-plus.apk"><img src="docs/telecharger.svg" alt="Télécharger l'application" width="380"></a>
 
-Version 0.7.1 · Android 9 ou plus · [Nouveautés](CHANGELOG.md) · [À venir](#à-venir)
+Version 0.8 · Android 9 ou plus · [Nouveautés](CHANGELOG.md) · [À venir](#à-venir)
 
+<img src="docs/captures/profils.png" alt="Le choix du profil" width="130">
 <img src="docs/captures/accueil.png" alt="L'accueil et ses types de plat" width="130">
 <img src="docs/captures/vignettes.png" alt="Les recettes en vignettes" width="130">
 <img src="docs/captures/recette.png" alt="Une recette" width="130">
+<img src="docs/captures/galerie.png" alt="Les photos postées sur une recette" width="130">
 <img src="docs/captures/saisie.png" alt="La saisie d'une recette" width="130">
 <img src="docs/captures/compte.png" alt="La connexion avec Google" width="130">
 <img src="docs/captures/nuit.png" alt="L'accueil en mode nuit" width="130">
@@ -30,15 +32,18 @@ Une nouvelle version s'installe par-dessus l'ancienne, y compris quand elle s'ap
 
 | Où | Ce que tu y trouves |
 |---|---|
+| **Profils** | L'entrée de l'application : ses propres recettes, ou celles d'un proche. Chacun a un nom et un avatar. |
 | **Accueil** | Le sommaire du carnet : une case numérotée par type de plat, et en haut trois icônes pour chercher, ajouter, exporter ou importer. |
 | **Onglets** | Sur le bord droit, comme des intercalaires, pour passer d'un type de plat à l'autre. |
 | **Vignettes** | Les recettes du type choisi, en petites vignettes avec la photo du plat, et une recherche par nom ou par ingrédient. |
 | **Recette** | Des quantités recalculées selon le nombre de personnes, des ingrédients à barrer d'un toucher, un écran qui reste allumé. |
 | **Saisie** | Du texte libre : un ingrédient par ligne, une étape par ligne. Une ligne qui finit par « : » devient un intertitre. |
+| **Réalisations** | En bas de chaque recette, les photos que chacun a postées de sa version, avec une légende. Elles s'ouvrent en plein écran. |
+| **Groupe de proches** | On le rejoint avec un code d'invitation et un compte Google. Chacun voit les recettes et les photos des autres, et ne modifie que les siennes. Une recette peut être associée à plusieurs personnes. |
 | **Compte** | Facultatif : une connexion avec Google enregistre les recettes et leurs photos en ligne, pour les retrouver sur un autre téléphone. L'application reste utilisable sans Internet, et envoie les changements au retour du réseau. |
 | **Export et import** | Tout le carnet, photos comprises, dans un seul fichier. |
 
-Sans compte, les recettes restent sur le téléphone. Avec un compte, elles sont aussi gardées en ligne, dans une base hébergée à Paris où chacun n'accède qu'aux siennes. La connexion elle-même passe par les services de Google. « Mon compte » permet de tout effacer. Le détail est dans la [politique de confidentialité](https://diabolomint.github.io/Nero-apps/cuisine-plus/confidentialite/).
+Sans compte, les recettes restent sur le téléphone. Avec un compte, elles sont aussi gardées en ligne, dans une base hébergée à Paris où seuls les membres de ton groupe de proches peuvent les lire. Sans groupe, personne d'autre ne les voit. La connexion elle-même passe par les services de Google. « Mon compte » permet de tout effacer. Le détail est dans la [politique de confidentialité](https://diabolomint.github.io/Nero-apps/cuisine-plus/confidentialite/).
 
 ## Changer de téléphone
 
@@ -52,17 +57,6 @@ Sans compte, avec un fichier :
 L'import complète le carnet sans rien effacer. Si une recette existe des deux côtés, la version modifiée le plus récemment est gardée.
 
 ## À venir
-
-Rien de ce qui suit n'est encore dans la version à télécharger.
-
-### Cuisiner à plusieurs
-
-- **Groupe de proches** : on le rejoint avec un code d'invitation. Les recettes et les photos restent entre ses membres.
-- **Profils** : un écran d'accueil pour choisir qui cuisine, avec un nom et un avatar, sans limite de nombre. Le profil actif reste visible, et on en change d'un toucher.
-- **Recettes signées** : chaque recette porte un ou plusieurs auteurs. On affiche les siennes, celles d'un proche ou celles de tout le groupe.
-- **Galerie de photos** : sur chaque recette, chacun ajoute la photo de sa version, avec une légende s'il le souhaite. Les photos s'ouvrent en plein écran, avec leur auteur et leur date.
-
-### Et aussi
 
 Une sortie sur le Play Store.
 
