@@ -1,5 +1,20 @@
 # Nouveautés
 
+## 0.9 (2 janvier 2027)
+
+- Des amis à la place du groupe : chacun a son code ami. Entrer le code de quelqu'un lui envoie une demande ; une fois acceptée, chacun voit les recettes et les photos de l'autre. L'ami d'un ami ne voit rien. Les membres d'un groupe de la 0.8 deviennent amis tout seuls.
+- La connexion avec Google est demandée à l'ouverture. Ensuite, l'application reste utilisable sans Internet, et les recettes déjà sur le téléphone rejoignent le compte.
+- La photo de profil s'importe depuis le téléphone et se recadre. Sans photo, l'initiale sur un fond de couleur ; les emojis disparaissent.
+- Chaque case de l'accueil indique son nombre de recettes, et les onglets portent le nom des catégories.
+- La catégorie « Sauces » disparaît : ses recettes sont rangées dans « Accompagnements ».
+- « Mon compte » permet de ne plus garder ses recettes sur le téléphone, mais seulement en ligne.
+- Supprimer son compte efface aussi les recettes et les photos du téléphone, après avoir proposé de les exporter.
+- Fond beige clair partout, de jour comme de nuit.
+- Une recette peut garder le lien de la vidéo ou de la page d'où elle vient : Instagram, TikTok, YouTube ou tout autre site. Un bouton sur la recette l'ouvre.
+- « Générer une liste de courses », sous les ingrédients d'une recette : on choisit le nombre de personnes, et une nouvelle liste ou une liste existante. Les quantités de plusieurs recettes s'additionnent.
+- Dans la liste, chaque article se coche quand on l'a déjà. Les articles sont rangés par rayon ; on peut en ajouter, les corriger, les faire glisser d'une section à l'autre et créer ses propres sections.
+- Les listes se retrouvent depuis l'accueil. Elles suivent le compte d'un téléphone à l'autre et l'export, mais ne sont jamais partagées.
+
 ## 0.8.1 (2 janvier 2027)
 
 - La photo d'un proche choisie comme vignette n'est plus copiée : elle disparaît s'il quitte le groupe ou supprime son compte, et la recette retrouve sa photo précédente.
