@@ -1,5 +1,7 @@
 # Nouveautés
 
+L'application s'appelle désormais **À la louche**. Les versions 0.1 à 0.6 portent encore le nom Cuisine+.
+
 ## 0.6 (2 janvier 2027)
 
 - L'accueil devient un sommaire : trois colonnes de cases, chacune avec son icône, son nom et son numéro.
