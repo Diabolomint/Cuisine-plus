@@ -1,5 +1,10 @@
 # Nouveautés
 
+## 0.8.1 (2 janvier 2027)
+
+- La photo d'un proche choisie comme vignette n'est plus copiée : elle disparaît s'il quitte le groupe ou supprime son compte, et la recette retrouve sa photo précédente.
+- Un compte supprimé ne laisse plus son identifiant technique dans les recettes de ses proches ni dans le groupe.
+
 ## 0.8 (2 janvier 2027)
 
 - L'application s'ouvre sur le choix d'un profil : le sien, et ceux de ses proches. Chacun a un nom et un avatar, avec une couleur, un emoji ou une photo.

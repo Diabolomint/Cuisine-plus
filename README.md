@@ -6,7 +6,7 @@ Le carnet de recettes de la maison, sur Android. Simple, épuré, et à partager
 
 <a href="https://github.com/Diabolomint/Cuisine-plus/raw/HEAD/telechargement/cuisine-plus.apk"><img src="docs/telecharger.svg" alt="Télécharger l'application" width="380"></a>
 
-Version 0.8 · Android 9 ou plus · [Nouveautés](CHANGELOG.md) · [À venir](#à-venir)
+Version 0.8.1 · Android 9 ou plus · [Nouveautés](CHANGELOG.md) · [À venir](#à-venir)
 
 <img src="docs/captures/profils.png" alt="Le choix du profil" width="130">
 <img src="docs/captures/accueil.png" alt="L'accueil et ses types de plat" width="130">
